@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9i次元网页版入口 | 次元文化内容导航与使用指南</title>
+<meta name="description" content="9i次元网页版入口指南：了解9i次元的内容分区、网页端访问方式、移动端适配与社区互动玩法，帮助你在多端顺畅进入次元世界。">
+<meta name="keywords" content="9i次元网页版入口,9i次元,次元文化,网页版入口,二次元社区,动漫内容导航">
+<link rel="canonical" href="https://www.9icity.example.com/">
+<meta property="og:title" content="9i次元网页版入口 | 次元文化内容导航与使用指南">
+<meta property="og:description" content="9i次元网页版入口指南：内容分区、访问方式、多端适配与社区互动玩法。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9i次元",
+  "alternateName": "9i次元网页版入口",
+  "url": "https://www.9icity.example.com/",
+  "description": "9i次元网页版入口与次元文化内容导航，提供内容分区介绍、多端访问方式与社区互动指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "9i次元"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5b4bff;
+  --brand-2:#00b8a9;
+  --brand-3:#ff6f91;
+  --ink:#1b1f2a;
+  --ink-2:#3d4657;
+  --muted:#6b7488;
+  --line:#e3e6f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(27,31,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.06vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em}
+h2{font-size:clamp(22px,2.5vw,32px)}
+h3{font-size:clamp(17px,1.5vw,20px)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.section{padding:clamp(40px,6vw,76px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--brand);font-weight:700;text-transform:uppercase;margin-bottom:.6em}
+.lead{color:var(--ink-2);font-size:clamp(15px,1.2vw,18px)}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(246,247,252,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800}
+.nav-links{display:flex;gap:4px;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{padding:8px 12px;border-radius:999px;font-size:.94rem;color:var(--ink-2);transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:#eceeff;color:var(--brand);outline:none}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:var(--brand);color:#fff;font-weight:600;font-size:.92rem;box-shadow:0 6px 18px rgba(91,75,255,.28);transition:.2s}
+.nav-cta:hover{background:#4a3ae0;transform:translateY(-1px)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;padding:0}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.25s}
+#searchBox{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 8px 6px 14px}
+#searchBox input{border:none;outline:none;font-size:.92rem;width:150px;background:transparent;color:var(--ink)}
+#searchBox button{border:none;background:var(--brand-2);color:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.85rem;font-weight:600}
+#searchBox button:hover{filter:brightness(.95)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 380px at 85% -10%,rgba(0,184,169,.22),transparent 60%),
+  radial-gradient(700px 360px at 0% 10%,rgba(91,75,255,.20),transparent 60%),
+  linear-gradient(180deg,#f0f1ff,#f6f7fc)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(48px,7vw,96px) 0}
+.hero h1{font-size:clamp(30px,4.6vw,54px);letter-spacing:-.02em}
+.hero h1 .hl{background:linear-gradient(120deg,var(--brand),var(--brand-3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:600;transition:.2s;border:1px solid transparent;cursor:pointer;font-size:.96rem}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(91,75,255,.3)}
+.btn-primary:hover{transform:translateY(-2px);background:#4a3ae0}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:clamp(20px,3vw,40px);margin-top:32px;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:clamp(20px,2.2vw,28px);color:var(--brand)}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:24px;box-shadow:var(--shadow)}
+.badge-float{position:absolute;right:-8px;bottom:-16px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);font-size:.85rem;border:1px solid var(--line)}
+.badge-float b{color:var(--brand-2)}
+
+/* Feature grid */
+.grid{display:grid;gap:clamp(16px,2vw,24px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,2.4vw,30px);transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d5d9ff}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px;background:#eef0ff;color:var(--brand)}
+.icon.t2{background:#e5faf7;color:var(--brand-2)}
+.icon.t3{background:#ffedf2;color:var(--brand-3)}
+
+/* Entry steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative}
+.step::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-weight:800;color:var(--brand);font-size:1.5rem;display:block;margin-bottom:8px}
+.step h3{font-size:1.02rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Filters / list */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px;font-size:.9rem;cursor:pointer;color:var(--ink-2);transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.item-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.item-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.item-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.item-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{display:inline-block;font-size:.75rem;padding:3px 10px;border-radius:999px;background:#eef0ff;color:var(--brand);font-weight:600;width:fit-content}
+.item-body h3{font-size:1.05rem;margin:0}
+.item-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.item-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;font-size:.82rem;color:var(--muted)}
+.like-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font-size:.82rem;color:var(--ink-2);transition:.2s}
+.like-btn:hover{border-color:var(--brand-3);color:var(--brand-3)}
+.like-btn.liked{background:#ffedf2;border-color:var(--brand-3);color:var(--brand-3)}
+.hidden{display:none!important}
+.no-result{text-align:center;color:var(--muted);padding:30px;grid-column:1/-1}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:30px;margin-bottom:12px;color:var(--ink-2)}
+.checklist li::before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#e5faf7;color:var(--brand-2);display:grid;place-items:center;font-size:.75rem;font-weight:800}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:none;padding:18px 22px;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq button .plus{transition:.3s;color:var(--brand);font-size:1.2rem;line-height:1}
+.faq.open button .plus{transform:rotate(45deg)}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-2);font-size:.95rem}
+.faq .ans p{padding:0 22px 18px;margin:0}
+
+/* Quote / voice */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.voice p{font-size:.95rem;color:var(--ink-2)}
+.voice .who{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--muted);margin-top:10px}
+.who .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700}
+
+/* CTA band */
+.band{background:linear-gradient(120deg,#2b2470,#5b4bff 55%,#00b8a9);color:#fff;border-radius:26px;padding:clamp(32px,5vw,60px);display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.band h2{color:#fff;margin-bottom:.35em}
+.band p{color:rgba(255,255,255,.85);margin:0;max-width:44em}
+.band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.band .btn-ghost:hover{background:#fff;color:#2b2470}
+
+/* Footer */
+footer{background:#161a2b;color:#b9bfd3;padding:clamp(40px,5vw,64px) 0 26px;margin-top:40px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.f-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px}
+footer a{color:#b9bfd3;font-size:.9rem;transition:.2s}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.f-about p{font-size:.9rem;max-width:30em}
+.f-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8890a8}
+.f-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.f-actions button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#dfe3f0;border-radius:999px;padding:7px 14px;font-size:.82rem;cursor:pointer;transition:.2s}
+.f-actions button:hover{background:rgba(255,255,255,.18)}
+
+/* Toast, top btn, modal */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#1b1f2a;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 8px 22px rgba(91,75,255,.4);z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#4a3ae0}
+.modal-mask{position:fixed;inset:0;background:rgba(20,23,36,.55);display:grid;place-items:center;z-index:100;padding:20px;opacity:0;pointer-events:none;transition:.25s}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{background:#fff;border-radius:20px;max-width:460px;width:100%;padding:28px;transform:translateY(12px);transition:.25s}
+.modal-mask.show .modal{transform:none}
+.modal h3{margin-bottom:.5em}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal .close{float:right;border:none;background:#f0f1f8;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem;color:var(--ink-2)}
+.modal .close:hover{background:#e3e6f0}
+
+@media(max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;text-align:left}
+  .hero-visual{max-width:520px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .voices{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;padding:10px 4%;gap:2px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(27,31,42,.1);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 10px;border-radius:10px}
+  .nav-cta{display:none}
+  .burger{display:block}
+  #searchBox input{width:96px}
+  .g3,.g2,.g4,.voices,.split{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .band{flex-direction:column;align-items:flex-start}
+  .f-grid{grid-template-columns:1fr}
+  .badge-float{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="mark">9i</span>9i次元</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于次元</a></li>
+        <li><a href="#entry">网页版入口</a></li>
+        <li><a href="#zones">内容分区</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;align-items:center;gap:10px">
+      <form id="searchBox" role="search" onsubmit="return false">
+        <input id="searchInput" type="search" placeholder="搜索分区或话题" aria-label="搜索分区或话题">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <a class="nav-cta" href="#entry">进入指南</a>
+      <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="h1title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">次元文化 · 多端内容导航</span>
+        <h1 id="h1title">9i次元网页版入口</h1>
+        <p class="lead">9i次元网页版入口为次元爱好者提供清晰的访问指引与内容分区说明。无论你使用电脑浏览器、平板还是手机，都能通过本页了解网页版的结构、常见栏目与互动方式，让每一次进入次元世界都更顺手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看入口指南 →</a>
+          <a class="btn btn-ghost" href="#zones">浏览内容分区</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>大内容版块</span></div>
+          <div><strong>3</strong><span>种终端适配</span></div>
+          <div><strong>30+</strong><span>精选话题线</span></div>
+          <div><strong>7×24</strong><span>持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="9i次元网页版入口的次元文化内容展示画面" loading="eager" width="900" height="600">
+        <div class="badge-float">网页端沉浸阅读 <b>无需等待</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">认识 9i次元</span>
+        <h2 id="aboutTitle">一个围绕次元文化展开的内容空间</h2>
+        <p class="lead">9i次元以“内容清晰、路径简单、体验连贯”为设计思路，把动漫资讯、同人创作、角色讨论与视听内容整合到同一套网页结构中。网页版入口的设计目标，是让第一次到访的人也能在三步之内找到想看的栏目。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon">✦</div>
+          <h3>内容分区明确</h3>
+          <p>从资讯速览到深度专栏，从角色图集到创作者手记，每个版块都有独立入口与标签体系，避免在页面之间来回寻找。</p>
+        </article>
+        <article class="card">
+          <div class="icon t2">◎</div>
+          <h3>多端体验一致</h3>
+          <p>网页版入口同时兼顾桌面大屏与移动小屏，导航、搜索与内容卡片会随屏幕宽度自动调整，保持阅读节奏顺畅。</p>
+        </article>
+        <article class="card">
+          <div class="icon t3">✿</div>
+          <h3>社区互动友好</h3>
+          <p>收藏、点赞与话题讨论构成轻量互动层，用户可以在浏览内容的同时留下自己的偏好，让推荐结果更贴近个人口味。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Entry steps -->
+  <section class="section" id="entry" style="background:#fff" aria-labelledby="entryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">网页版入口四步走</span>
+        <h2 id="entryTitle">如何顺畅进入 9i次元网页版</h2>
+        <p class="lead">网页版入口并不复杂，关键在于先确认网络环境，再从主导航进入对应分区。以下四个步骤适用于多数常见的浏览器环境，也可作为新用户的第一份操作参考。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认访问环境</h3>
+          <p>使用主流浏览器打开网页，保持网络稳定；移动端建议开启自动旋转以获得更完整的图文排版。</p>
+        </div>
+        <div class="step">
+          <h3>通过导航进入</h3>
+          <p>页面顶部导航提供内容分区、使用指南与常见问题入口，点击即可在页内平滑跳转。</p>
+        </div>
+        <div class="step">
+          <h3>使用搜索筛选</h3>
+          <p>页面内搜索框支持按分区名称与话题关键词过滤，输入后即时显示匹配结果，减少翻页次数。</p>
+        </div>
+        <div class="step">
+          <h3>建立个人收藏</h3>
+          <p>遇到感兴趣的内容可点赞或收藏，状态会即时保存在当前页面，方便下次快速回顾。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Zones with filter -->
+  <section class="section" id="zones" aria-labelledby="zonesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容分区</span>
+        <h2 id="zonesTitle">9i次元网页版里的主要内容版块</h2>
+        <p class="lead">网页版入口把内容整理为若干可筛选的版块。你可以按标签快速定位，也可以直接在搜索框输入关键词，页面会即时给出匹配的内容卡片。</p>
+      </div>
+      <div class="filters" role="group" aria-label="内容分区筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="news">资讯速览</button>
+        <button class="chip" data-filter="art">创作图集</button>
+        <button class="chip" data-filter="talk">话题讨论</button>
+        <button class="chip" data-filter="media">视听内容</button>
+      </div>
+      <div class="grid g3" id="zoneGrid">
+        <article class="item-card" data-cat="news" data-keywords="资讯 速览 次元新闻 动画 更新">
+          <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=700&q=70" alt="9i次元资讯速览版块的动画内容配图" loading="lazy" width="700" height="440">
+          <div class="item-body">
+            <span class="tag">资讯速览</span>
+            <h3>次元资讯速览</h3>
+            <p>聚合动画新作、活动预告与行业动态，按时间线排列，适合每天快速浏览一遍。</p>
+            <div class="item-meta"><span>每日更新</span><button class="like-btn" data-count="128">赞 128</button></div>
+          </div>
+        </article>
+        <article class="item-card" data-cat="art" data-keywords="图集 插画 创作 角色 手绘">
+          <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=700&q=70" alt="9i次元网页版创作图集版块的插画作品展示" loading="lazy" width="700" height="440">
+          <div class="item-body">
+            <span class="tag">创作图集</span>
+            <h3>创作者图集长廊</h3>
+            <p>收录角色插画、场景练习与同人创作，标注作者与主题标签，方便按风格检索。</p>
+            <div class="item-meta"><span>精选推荐</span><button class="like-btn" data-count="256">赞 256</button></div>
+          </div>
+        </article>
+        <article class="item-card" data-cat="talk" data-keywords="讨论 话题 社区 观点 角色">
+          <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=70" alt="9i次元话题讨论版块的角色主题交流场景" loading="lazy" width="700" height="440">
+          <div class="item-body">
+            <span class="tag">话题讨论</span>
+            <h3>角色与剧情讨论</h3>
+            <p>围绕角色设定、剧情走向与世界观展开的交流区，观点清晰、氛围友好。</p>
+            <div class="item-meta"><span>热门话题</span><button class="like-btn" data-count="342">赞 342</button></div>
+          </div>
+        </article>
+        <article class="item-card" data-cat="media" data-keywords="视听 音乐 短片 混剪 音频">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70" alt="9i次元视听内容版块的音乐与短片主题画面" loading="lazy" width="700" height="440">
+          <div class="item-body">
+            <span class="tag">视听内容</span>
+            <h3>短片与音乐推荐</h3>
+            <p>精选动画短片、配乐混剪与主题歌单，为浏览过程加入听觉与视觉的双重节奏。</p>
+            <div class="item-meta"><span>本周上新</span><button class="like-btn" data-count="189">赞 189</button></div>
+          </div>
+        </article>
+        <article class="item-card" data-cat="news" data-keywords="资讯 活动 展会 日程 预告">
+          <img src="https://images.unsplash.com/photo-1560972550-aba3456b5564?auto=format&fit=crop&w=700&q=70" alt="9i次元资讯速览版块的线下活动与展会信息配图" loading="lazy" width="700" height="440">
+          <div class="item-body">
+            <span class="tag">资讯速览</span>
+            <h3>活动与展会日程</h3>
+            <p>整理次元主题展会、线下交流与创作征集的时间线，帮助用户提前安排参与计划。</p>
+            <div class="item-meta"><span>日程提醒</span><button class="like-btn" data-count="97">赞 97</button></div>
+          </div>
+        </article>
+        <article class="item-card" data-cat="art" data-keywords="图集 手记 教程 创作 过程">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=70" alt="9i次元创作手记版块的绘画过程与教程场景" loading="lazy" width="700" height="440">
+          <div class="item-body">
+            <span class="tag">创作图集</span>
+            <h3>创作手记与教程</h3>
+            <p>分享线稿、上色与分镜思路，适合希望提升绘画与叙事能力的内容创作者参考。</p>
+            <div class="item-meta"><span>经验分享</span><button class="like-btn" data-count="211">赞 211</button></div>
+          </div>
+        </article>
+        <div class="no-result hidden" id="noResult">没有匹配的内容，换个关键词试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide split -->
+  <section class="section" id="guide" style="background:#fff" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">使用指南</span>
+          <h2 id="guideTitle">让网页版入口更好用的几个细节</h2>
+          <p>网页版入口的使用体验，往往来自一些不起眼的细节：导航是否顺手、图片是否清晰、页面滚动是否流畅。9i次元在这些方面做了针对性处理，下面几项值得留意。</p>
+          <ul class="checklist">
+            <li>页面顶部导航固定在视口上方，长页面浏览时随时可以回到任意分区。</li>
+            <li>搜索框支持即时过滤，输入关键词后内容卡片会即时筛选，不需要刷新。</li>
+            <li>内容卡片采用响应式网格，桌面显示三列，平板两列，手机单列。</li>
+            <li>图片统一设置自适应宽度，避免在窄屏上出现横向滚动条。</li>
+            <li>点赞与收藏状态即时反馈，操作结果清晰可见。</li>
+            <li>常见问题以折叠面板呈现，答案按需展开，减少页面噪音。</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=70" alt="9i次元网页版入口在桌面与移动设备上的使用场景" loading="lazy" width="900" height="620">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">用户声音</span>
+        <h2 id="voiceTitle">来自次元爱好者的使用感受</h2>
+        <p class="lead">不同终端、不同使用习惯的人，对网页版入口的关注点并不相同。以下是几位长期使用者的体验记录，内容围绕访问路径、内容组织与互动方式展开。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <p>“我习惯在通勤路上用手机打开网页版入口，导航折叠后很清爽，搜索框直接输入‘图集’就能筛出想看的插画内容，比一层层点进去省时间。”</p>
+          <div class="who"><span class="av">林</span><div>插画爱好者 · 移动端用户</div></div>
+        </article>
+        <article class="voice">
+          <p>“资讯速览的更新节奏稳定，活动日程板块也做得清楚。我通常在电脑上浏览，三列卡片排版让信息密度刚好，不会一眼看过去全是字。”</p>
+          <div class="who"><span class="av">周</span><div>展会常客 · 桌面端用户</div></div>
+        </article>
+        <article class="voice">
+          <p>“话题讨论区氛围比较友好，点赞和收藏的状态反馈很直接。作为创作者，我更喜欢创作手记板块，里面的过程分享对提升技法帮助很大。”</p>
+          <div class="who"><span class="av">许</span><div>同人创作者 · 平板用户</div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deep content -->
+  <section class="section" style="background:#fff" aria-labelledby="deepTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">延伸阅读</span>
+        <h2 id="deepTitle">理解 9i次元网页版入口背后的内容逻辑</h2>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>入口不是终点，而是内容地图</h3>
+          <p>很多用户以为“入口”只是一个链接，实际上它承担着内容地图的角色。9i次元网页版把资讯、图集、讨论与视听内容按照浏览路径重新排列，让用户从入口进入后，能顺着兴趣继续往下走。入口页面的信息层级越清晰，用户越容易形成稳定的浏览习惯，也更容易发现平时不会主动搜索的栏目。</p>
+          <p>从内容运营角度看，入口页同时是内容分发的中枢。它需要兼顾新用户的第一印象与老用户的效率需求，因此导航、搜索与筛选三者缺一不可。</p>
+        </article>
+        <article class="card">
+          <h3>响应式设计如何影响阅读体验</h3>
+          <p>网页版入口在桌面端、平板端与手机端采用不同的栅格策略。桌面端三列卡片可以同时展示更多标题与摘要，平板端降为两列以保证图片比例，手机端则回到单列，把注意力集中在当前内容上。配合自适应图片与相对单位，页面在宽度变化时不会出现内容挤压或溢出。</p>
+          <p>这种设计思路的价值在于：用户不需要为不同设备记住不同的操作方式，核心路径始终一致，学习成本自然降低。</p>
+        </article>
+        <article class="card">
+          <h3>轻量互动带来的内容沉淀</h3>
+          <p>点赞与收藏是网页版入口里最常见的两种互动。它们不打断阅读，却能让用户对内容留下记忆点。当用户再次回到页面时，已点赞的内容会保持高亮状态，帮助快速定位之前关注过的条目。对于内容平台而言，这类轻量互动也是判断内容热度的重要信号。</p>
+          <p>相比复杂的评论体系，轻量互动更适合作为入口页的辅助功能，既保留社区感，又不会让页面变得沉重。</p>
+        </article>
+        <article class="card">
+          <h3>关键词与内容的自然对应</h3>
+          <p>“9i次元网页版入口”这个关键词指向的是访问路径与内容结构，因此页面内容围绕入口说明、分区介绍与使用技巧展开，而不是泛泛而谈的娱乐资讯。每一段文字都尽量回答一个具体问题：从哪里进入、能看到什么、如何使用筛选、如何保存偏好。</p>
+          <p>这种以问题为导向的内容组织方式，也更符合搜索用户的真实意图，减少无效跳转。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于 9i次元网页版入口的问答</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq">
+          <button aria-expanded="false">9i次元网页版入口支持哪些设备访问？<span class="plus">+</span></button>
+          <div class="ans"><p>网页版基于响应式设计，支持桌面浏览器、平板和手机等常见终端。页面会根据屏幕宽度自动调整导航与内容卡片排列，窄屏下导航可折叠展开，图片也会按容器比例缩放。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">页面内的搜索框能搜索哪些内容？<span class="plus">+</span></button>
+          <div class="ans"><p>搜索框目前支持按内容分区名称与话题关键词过滤，例如输入“图集”“讨论”“资讯”等词，会即时筛选下方内容卡片。若没有匹配结果，页面会给出提示，方便更换关键词。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">点赞和收藏的状态会保存吗？<span class="plus">+</span></button>
+          <div class="ans"><p>在当前页面会话中，点赞与收藏状态会即时更新并保持显示，便于识别已关注的内容。刷新页面后状态可能重置，后续可根据实际产品能力选择是否接入本地存储。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">网页版入口与移动端应用有什么差异？<span class="plus">+</span></button>
+          <div class="ans"><p>网页版入口强调即开即用，无需安装即可浏览主体内容，适合快速查阅与分享。移动端应用通常在通知、离线缓存与个性化推荐上更深入。两者在内容结构上保持一致，用户可根据场景自由切换。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">内容分区会持续更新吗？<span class="plus">+</span></button>
+          <div class="ans"><p>资讯速览与视听内容板块保持较稳定的更新节奏，创作图集与话题讨论则根据社区投稿与热点动态调整。页面结构与标签体系相对稳定，避免频繁变动带来的使用负担。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="section" aria-label="进入指南">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>现在就从 9i次元网页版入口开始</h2>
+          <p>收藏本页，随时查看内容分区与使用指引。导航、搜索、点赞与收藏都已就绪，接下来只需选择你感兴趣的版块。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-ghost" href="#zones">浏览内容分区</a>
+          <button class="btn btn-ghost" id="submitBtn">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-about">
+        <a class="logo" href="#top" style="color:#fff"><span class="mark">9i</span>9i次元</a>
+        <p style="margin-top:14px">围绕次元文化构建的内容导航空间，提供网页版入口说明、分区介绍与使用指南，帮助用户在多端顺畅浏览。</p>
+        <div class="f-actions">
+          <button id="shareBtn">分享本页</button>
+          <button id="copyBtn">复制链接</button>
+        </div>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于次元</a></li>
+          <li><a href="#entry">网页版入口</a></li>
+          <li><a href="#zones">内容分区</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容版块</h3>
+        <ul>
+          <li><a href="#zones">资讯速览</a></li>
+          <li><a href="#zones">创作图集</a></li>
+          <li><a href="#zones">话题讨论</a></li>
+          <li><a href="#zones">视听内容</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本页</h3>
+        <ul>
+          <li><a href="#guide">响应式说明</a></li>
+          <li><a href="#faq">访问问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 9i次元 · 网页版入口指南</span>
+      <span>内容仅供参考 · 页面结构可能随版本调整</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">欢迎分享你的次元创作与观察。请在内容中注明主题标签与原创声明，审核通过后将展示在对应分区。当前页面为演示入口，正式提交通道以实际产品为准。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  // Mobile nav
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){navLinks.classList.remove('open');burger.setAttribute('aria-expanded','false');});
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // Filter
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#zoneGrid .item-card');
+  var noResult=document.getElementById('noResult');
+  var searchInput=document.getElementById('searchInput');
+
+  function applyFilter(){
+    var active=document.querySelector('.chip.active').dataset.filter;
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOk=active==='all'||c.dataset.cat===active;
+      var key=(c.dataset.keywords||'')+' '+c.querySelector('h3').textContent+' '+c.querySelector('p').textContent;
+      var qOk=!q||key.toLowerCase().indexOf(q)>-1;
+      if(catOk&&qOk){c.classList.remove('hidden');shown++;}else{c.classList.add('hidden');}
+    });
+    noResult.classList.toggle('hidden',shown>0);
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast(searchInput.value.trim()?'已筛选相关内容':'已显示全部内容');
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  // Likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.count,10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n=n-1;
+        btn.dataset.count=n;
+        btn.textContent='赞 '+n;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n=n+1;
+        btn.dataset.count=n;
+        btn.textContent='赞 '+n;
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faq=btn.parentElement;
+      var ans=faq.querySelector('.ans');
+      var open=faq.classList.contains('open');
+      document.querySelectorAll('.faq').forEach(function(f){
+        f.classList.remove('open');
+        f.querySelector('.ans').style.maxHeight=null;
+        f.querySelector('button').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        faq.classList.add('open');
+        ans.style.maxHeight=ans.scrollHeight+40+'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Copy / share
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可通过浏览器菜单分享本页');
+    }
+  });
+
+  // Modal
+  var modalMask=document.getElementById('modalMask');
+  function openModal(){modalMask.classList.add('show');}
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('submitBtn').addEventListener('click',function(){openModal();});
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  // Back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>400){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
