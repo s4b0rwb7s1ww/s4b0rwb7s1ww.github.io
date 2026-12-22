@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视频直播在线_高清视频直播在线观看_视频直播在线平台</title>
+<meta name="description" content="视频直播在线平台，提供高清视频直播在线观看、多路信号切换、低延迟互动与回看服务，覆盖体育赛事、发布会与演出现场，随时在线观看。">
+<meta name="keywords" content="视频直播在线,高清视频直播在线观看,视频直播在线平台,在线直播">
+<meta property="og:title" content="视频直播在线_高清视频直播在线观看_视频直播在线平台">
+<meta property="og:description" content="视频直播在线平台，提供高清视频直播在线观看、多路信号切换、低延迟互动与回看服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b4fd8;
+  --brand-2:#0e3aa8;
+  --accent:#ff7a3d;
+  --ink:#141a26;
+  --ink-2:#3a4254;
+  --line:#dfe4ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,26,38,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:800}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.25rem;font-weight:900;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo .dot{
+  width:.7em;height:.7em;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 4px rgba(255,122,61,.18);
+  animation:pulse 2.2s infinite;
+}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(255,122,61,.05)}}
+.main-nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.nav-list{display:flex;gap:.35rem;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:.2s;
+}
+.nav-list a:hover{background:#e9efff;color:var(--brand-2);text-decoration:none}
+.nav-list a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#0e1f4d 0%,#1b4fd8 55%,#2a6bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,122,61,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;align-items:center;
+}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3rem);margin-bottom:.5em}
+.hero h1 span{color:#ffd9c2}
+.hero p{color:#d9e3ff;font-size:clamp(.98rem,1.4vw,1.1rem);max-width:34em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  padding:.8rem 1.5rem;border-radius:999px;border:0;font-size:1rem;font-weight:700;
+  font-family:inherit;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(255,122,61,.35)}
+.btn-primary:hover{background:#ff6218;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);color:#fff;text-decoration:none}
+.hero-live{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-live img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.live-tag{
+  display:inline-flex;align-items:center;gap:.4rem;background:#e8253f;color:#fff;
+  font-size:.78rem;font-weight:700;padding:.22rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+.live-tag i{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+.hero-live .cap{color:#e7eeff;font-size:.92rem;margin:.7rem 0 0}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0;border-bottom:1px solid var(--line);
+}
+.stat{background:var(--card);border-radius:var(--radius);padding:1.1rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.8rem);color:var(--brand)}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:800;color:var(--brand);
+  background:#e9efff;padding:.28rem .75rem;border-radius:999px;margin-bottom:.8rem;letter-spacing:1px;
+}
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(20,26,38,.13)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.9rem}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.8rem}
+.tag{font-size:.75rem;font-weight:700;padding:.2rem .55rem;border-radius:6px;background:#eef2fb;color:var(--ink-2)}
+.tag.live{background:#ffe6ec;color:#c81e3d}
+.tag.up{background:#e6f7ee;color:#127a45}
+
+/* action bar */
+.actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f3f6fd;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.4rem .8rem;font-size:.85rem;font-weight:700;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{background:#e4ecff;color:var(--brand-2);border-color:#b9cbff}
+.icon-btn.liked{background:#ffe6ec;color:#c81e3d;border-color:#ffbccb}
+.icon-btn.saved{background:#fff3e0;color:#a55a06;border-color:#ffd8ac}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.9rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:#b9cbff;color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;
+  font-family:inherit;min-width:12rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(27,79,216,.15)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.5rem 1.1rem;
+  font-weight:700;cursor:pointer;font-family:inherit;
+}
+.empty-tip{display:none;padding:1.5rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2);
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#127a45;font-weight:900;
+}
+.feature-strip{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem;
+}
+.feature-strip div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem}
+.feature-strip b{display:block;color:var(--brand);font-size:1.05rem}
+.feature-strip span{font-size:.86rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f3f6fd}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a.open{max-height:400px;padding-bottom:1.1rem}
+.faq-a p{color:var(--ink-2);font-size:.95rem;margin:0}
+
+/* quote / note */
+.note{
+  background:linear-gradient(135deg,#eef3ff,#f7f9ff);border-left:5px solid var(--brand);
+  border-radius:12px;padding:1.2rem 1.4rem;color:var(--ink-2);
+}
+.note strong{color:var(--brand-2)}
+
+/* footer */
+.site-footer{background:#0f1a34;color:#c7d2e8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c7d2e8;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.86rem;color:#8f9dbb;
+}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141a26;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:300;box-shadow:0 10px 24px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,26,52,.6);display:none;
+  align-items:center;justify-content:center;z-index:400;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal-close{
+  float:right;border:0;background:#f3f6fd;border-radius:8px;width:2rem;height:2rem;
+  font-size:1.1rem;cursor:pointer;color:var(--ink-2);font-family:inherit;
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(27,79,216,.4);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{width:100%;order:3}
+  .nav-list{display:none;flex-direction:column;gap:.2rem;padding:.6rem 0;border-top:1px solid var(--line)}
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.6rem .8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .feature-strip{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .logo{font-size:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="视频直播在线 首页"><span class="dot" aria-hidden="true"></span>视频直播在线</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav class="main-nav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#live" class="active">正在直播</a></li>
+        <li><a href="#watch">观看方式</a></li>
+        <li><a href="#tech">画质与延迟</a></li>
+        <li><a href="#scenes">直播场景</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">视频直播在线：随时开启的<span>高清现场</span></h1>
+        <p>视频直播在线平台将赛事、发布会与演出汇聚到同一个入口，打开浏览器即可高清视频直播在线观看。多线路智能调度、端到端低延迟传输与实时互动叠加，让每一场直播都像坐在现场第一排。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#live">进入正在直播</a>
+          <a class="btn btn-ghost" href="#watch">查看观看方式</a>
+        </div>
+      </div>
+      <div class="hero-live">
+        <span class="live-tag"><i aria-hidden="true"></i>直播中</span>
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="视频直播在线平台上正在播放的体育赛事直播画面" loading="eager" width="900" height="506">
+        <p class="cap">城市马拉松总决赛 · 多机位视频直播在线 · 实时评论同步刷新</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="平台运行数据">
+      <div class="stat"><b>1280+</b><span>场月度在线直播</span></div>
+      <div class="stat"><b>1.2 秒</b><span>平均起播时延</span></div>
+      <div class="stat"><b>98.6%</b><span>直播流畅率</span></div>
+      <div class="stat"><b>24 小时</b><span>全天候在线值守</span></div>
+    </div>
+  </div>
+
+  <!-- Live list -->
+  <section id="live" aria-labelledby="liveTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">LIVE NOW</span>
+        <h2 id="liveTitle">视频直播在线节目单</h2>
+        <p>以下场次正在进行或即将开始，全部支持高清视频直播在线观看。可按类型筛选，也可以输入关键词快速找到想看的直播。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="sport">体育赛事</button>
+        <button class="chip" data-cat="show">演出发布</button>
+        <button class="chip" data-cat="talk">访谈对话</button>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索直播节目</label>
+          <input id="searchInput" type="search" placeholder="搜索节目或城市，如：马拉松">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="liveGrid">
+        <article class="card" data-cat="sport" data-key="城市马拉松 体育 总决赛 跑步">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="城市马拉松总决赛现场的视频直播在线画面">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag live">直播中</span><span class="tag">体育赛事</span></div>
+            <h3>城市马拉松总决赛</h3>
+            <p>六个机位跟随领跑集团，沿途补给点实时连线。视频直播在线观众切换线路后仍能保持同步进度，不会错过冲线瞬间。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="num">132</span></button>
+              <button class="icon-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="show" data-key="新品发布会 演出 科技 舞台">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="新品发布会舞台的视频直播在线画面，观众席座无虚席">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag live">直播中</span><span class="tag">演出发布</span></div>
+            <h3>秋季新品发布会</h3>
+            <p>主舞台信号与后台直击双路并行，发布会看点、参数拆解同步贴屏。支持回放逐帧查看，方便二次整理。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="num">86</span></button>
+              <button class="icon-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk" data-key="行业访谈 对话 嘉宾 直播">
+          <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=70" alt="两位嘉宾在演播室进行行业访谈视频直播在线的场景">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag up">即将开始</span><span class="tag">访谈对话</span></div>
+            <h3>技术与内容的长谈</h3>
+            <p>每期邀请行业一线从业者，围绕直播技术、内容运营与用户增长展开对话，观众可在评论区提交问题现场作答。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="num">54</span></button>
+              <button class="icon-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sport" data-key="篮球 联赛 体育 场馆 直播">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="篮球联赛直播画面，视频直播在线呈现球馆内比赛">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag up">今晚 19:30</span><span class="tag">体育赛事</span></div>
+            <h3>城市篮球联赛半决赛</h3>
+            <p>专业解说与数据面板同屏展示，暂停回放、关键球慢镜头一应俱全，手机上随手切换清晰度也能稳定观看。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="num">203</span></button>
+              <button class="icon-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="show" data-key="音乐现场 演出 乐队 音乐">
+          <img src="https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=800&q=70" alt="音乐现场演出的视频直播在线画面，舞台灯光闪耀">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag live">直播中</span><span class="tag">演出发布</span></div>
+            <h3>城市音乐现场之夜</h3>
+            <p>三支乐队轮番登台，音频采用高码率立体声通道，佩戴耳机即可感受到明显的声场层次与现场氛围。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="num">167</span></button>
+              <button class="icon-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk" data-key="公开课 教学 知识 直播">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="多人围坐学习讨论的公开课视频直播在线场景">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag up">明天 20:00</span><span class="tag">访谈对话</span></div>
+            <h3>镜头语言公开课</h3>
+            <p>从构图、焦段到现场调度，讲师边讲边演示，学员可在直播中直接提问，课后自动生成可回看的内容记录。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="num">97</span></button>
+              <button class="icon-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的直播场次，换一个关键词试试，例如“赛事”“发布会”或城市名称。</p>
+    </div>
+  </section>
+
+  <!-- Watch ways -->
+  <section id="watch" aria-labelledby="watchTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">HOW TO WATCH</span>
+        <h2 id="watchTitle">三种方式，随时随地视频直播在线</h2>
+        <p>不管身处办公室、通勤途中还是客厅大屏前，同一个账号都能接续观看进度。平台按网络状况自动匹配最优线路，减少缓冲与卡顿。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>打开就能看，无需复杂设置</h3>
+          <p>在浏览器输入地址即可进入直播大厅，无需下载客户端，也无需注册即可观看大部分公开场次。想要收藏节目、接收开播提醒或参与互动，用手机号登录账号即可全程同步个人观看记录。</p>
+          <ul class="checklist">
+            <li>网页端：桌面浏览器直接播放，支持画中画与全屏，边工作边看也不耽误。</li>
+            <li>移动端：自适应竖屏与横屏，弱网环境自动切换至流畅码率，流量消耗更可控。</li>
+            <li>大屏端：电视与投影设备投屏播放，客厅秒变第二现场。</li>
+            <li>账号同步：在手机上看了一半，回到电脑端可从原断点续播。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=900&q=70" alt="观众使用多种设备观看视频直播在线的场景" loading="lazy" width="900" height="600">
+      </div>
+
+      <div class="feature-strip">
+        <div><b>免安装</b><span>免插件、免下载，打开页面即进入播放状态。</span></div>
+        <div><b>多线路</b><span>后台自动测速并选择延迟最低的节点。</span></div>
+        <div><b>可回看</b><span>直播结束后自动生成回放，支持倍速与定位。</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech -->
+  <section id="tech" aria-labelledby="techTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">QUALITY</span>
+        <h2 id="techTitle">画质与延迟：视频直播在线的底层功夫</h2>
+        <p>一场直播好不好看，取决于编码、分发与播放三个环节的配合。我们把讲述重点放在观众真正能感知的地方：清晰度是否稳定、延迟是否够低、声音是否跟得上画面。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>自适应码率</h3>
+            <p>从标清到 4K 的多档码流同时备考，播放器每隔数秒评估一次带宽与丢包情况，在画质与流畅之间自动取平衡，避免突然卡住不动。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>低延迟链路</h3>
+            <p>边缘节点就近接入，结合快速传输协议压缩首帧等待时间。互动型直播可将延迟压到秒级，评论与画面基本对齐，不会出现“先听到欢呼再看进球”的割裂感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>多机位与导播</h3>
+            <p>现场多路信号经统一编排后推送，观众端可选择不同视角；主舞台、后台花絮与特写之间切换时保持时间轴一致。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>声音优先</h3>
+            <p>演出与赛事类直播启用独立音频通道与响度归一化处理，避免忽大忽小；语音清晰的访谈类内容则重点抑制环境底噪。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>稳定性保障</h3>
+            <p>关键场次采用双路冗余推流，主线路异常时观众端无感知切换，页面不跳转、进度不丢失，评论区也不会被清空。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>内容安全策略</h3>
+            <p>实时监管配合人工复核，异常弹幕与评论会被及时拦截；未成年人模式可限制部分互动与打赏入口，让观看环境更干净。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scenes -->
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">SCENES</span>
+        <h2 id="scenesTitle">适合视频直播在线的六类场景</h2>
+        <p>不同场景对延迟、机位数量和互动的诉求并不相同，平台按场景预设推荐方案，主办方与观众都能更快找到合适的观看节奏。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=800&q=70" alt="体育场馆内进行视频直播在线的赛事场景">
+          <div class="card-body">
+            <h3>体育赛事</h3>
+            <p>赛事直播对延迟最敏感。多机位覆盖、实时数据叠加与慢镜头回放共同构成观看体验，比分、时间与技术统计浮在画面上方，不影响专注度。关键回合结束后可立刻回看，不错过任何细节。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="大型发布会现场的视频直播在线画面">
+          <div class="card-body">
+            <h3>发布会与展会</h3>
+            <p>主舞台演讲、产品特写与观众提问可以同时呈现。观众既能看到完整的演讲内容，也能在侧栏查看参数要点与时间节点，后到的观众直接跳转到关心环节。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?auto=format&fit=crop&w=800&q=70" alt="演唱会现场观众举起手机的演出视频直播在线画面">
+          <div class="card-body">
+            <h3>演出与音乐现场</h3>
+            <p>灯光与声音是这类直播的核心。高码率视频搭配立体声音频，舞台氛围得以保留；同时提供不过度渲染的“原始画面”模式，喜欢自然色彩的人可以自行切换。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=800&q=70" alt="专家在镜头前进行知识分享视频直播在线的画面">
+          <div class="card-body">
+            <h3>公开课与知识分享</h3>
+            <p>讲师共享屏幕与摄像头画面并列显示，讲义、板书与提问区互不遮挡。直播结束后自动整理出章节标记，复习时可以直接定位到关键段落。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="团队会议以视频直播在线形式进行的场景">
+          <div class="card-body">
+            <h3>企业活动与内部直播</h3>
+            <p>年会、全员会与培训可在同一账号体系下进行，支持访问权限设置与观看名单记录。对跨区域团队而言，视频直播在线是成本更可控的信息同步方式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="户外活动现场的音视频直播在线画面">
+          <div class="card-body">
+            <h3>户外与文旅现场</h3>
+            <p>城市探访、景区导览与节庆活动人流动线各不相同。移动推流设备配合多网络聚合，在人多信号杂的区域也能维持可用的上传质量。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guideTitle">新手观看指南与常见误区</h2>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="用户在笔记本电脑上观看视频直播在线并查看评论区" loading="lazy" width="900" height="600">
+        <div>
+          <h3>三个步骤开始观看</h3>
+          <p>第一步，在直播大厅按类型或关键词找到感兴趣的场次；第二步，点击进入播放页，根据网络状况选择清晰度；第三步，收藏场次并开启开播提醒，后续不必再反复查找。整个过程不需要额外软件，浏览器即可完成。</p>
+          <h3>关于流畅度的常见误解</h3>
+          <p>很多人以为画面模糊一定是平台问题，其实多数情况源于本地网络波动。当带宽不足时，播放器会主动降低码率以保证连续播放，网络恢复后再自动回到高清档。若长期停留在低清，可尝试切换到其他线路或改用有线网络。</p>
+          <div class="note">
+            <strong>提示：</strong>直播开始前的十几秒是连接与缓冲阶段，画面短暂静止属于正常现象。若超过半分钟仍未出画，刷新页面或更换线路通常可以解决，不必频繁点按播放键。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于视频直播在线的常见问题</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">观看视频直播在线需要注册账号吗？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>公开场次无需注册即可观看，打开页面就能进入播放。注册账号后可以收藏节目、开启开播提醒、同步观看进度并参与评论互动，是否登录完全由你决定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">直播结束后还能回看吗？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>大部分场次在结束后会自动生成回放，回放支持倍速播放与章节定位。少数授权场次仅提供限时回看，具体以节目页说明为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机上观看很耗流量怎么办？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>可以在播放设置中开启省流模式，或手动选择较低的清晰度。连接 Wi-Fi 时页面会自动切换到更高码率，建议长期观看时优先使用稳定的无线网络。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">画面卡顿或没有声音如何处理？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>先确认浏览器未静音且标签页声音处于开启状态，再尝试切换线路或刷新页面。若使用投屏，检查音频输出设备是否选对，多数问题可在一次刷新内解决。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何提交自己的直播内容？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>点击页面下方的“内容投稿”入口填写场次信息与推流方式，审核通过后会安排上线时间并同步到直播大厅。赛事、演出与公开课类内容均可提交。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="note" style="display:flex;gap:1.2rem;align-items:center;justify-content:space-between;flex-wrap:wrap">
+        <div>
+          <h2 id="ctaTitle" style="margin-bottom:.3rem;font-size:1.3rem">让你的一场直播，也在线被看见</h2>
+          <p style="margin:0">不论是赛事、演出还是内部活动，视频直播在线都能为你提供稳定的推流与播放体验。</p>
+        </div>
+        <button class="btn btn-primary" id="openModal" type="button">内容投稿</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>视频直播在线</h4>
+        <p style="font-size:.92rem;color:#a9b6d0">专注高清视频直播在线观看，覆盖体育赛事、演出发布、访谈对话与知识分享等场景，多线路低延迟，随到随看。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#live">正在直播</a></li>
+          <li><a href="#watch">观看方式</a></li>
+          <li><a href="#tech">画质与延迟</a></li>
+          <li><a href="#scenes">直播场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与服务</h4>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#" id="openModal2">内容投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络信息</h4>
+        <ul>
+          <li>在线值守：全年 24 小时</li>
+          <li>投稿邮箱：live@example.com</li>
+          <li>服务时间：周一至周日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 视频直播在线 · 保留所有权利</span>
+      <span>高清视频直播在线观看 · 多线路低延迟 · 支持回看</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭投稿窗口">×</button>
+    <h3 id="modalTitle">内容投稿</h3>
+    <p>请准备好活动名称、预计开始时间、推流方式与联系方式，我们的运营同事会在一个工作日内与你确认上线安排。赛事、演出、发布会与公开课类内容均可提交。</p>
+    <p style="color:var(--brand-2);font-weight:700">投稿邮箱：live@example.com</p>
+    <p>提交后，审核通过的场次会出现在直播大厅，并可开启了开播提醒，观众可以提前收藏。</p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"视频直播在线",
+  "alternateName":"视频直播在线平台",
+  "description":"视频直播在线平台，提供高清视频直播在线观看、多路信号切换、低延迟互动与回看服务。",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"视频直播在线",
+    "description":"专注高清视频直播在线观看的服务平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  navList.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        navList.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+      navList.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    if(toastTimer)clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      if(btn.classList.toggle('liked')){num.textContent=n+1;showToast('已点赞，感谢支持这场直播');}
+      else{num.textContent=n;showToast('已取消点赞');}
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent='🔖 已收藏';
+        showToast('已收藏，开播前会提醒你');
+      }else{
+        btn.textContent='🔖 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#liveGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentCat==='all'||card.dataset.cat===currentCat;
+      var text=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)!==-1;
+      var ok=catOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok)visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      var ans=q.nextElementSibling;
+      ans.classList.toggle('open',!expanded);
+    });
+  });
+
+  var modalMask=document.getElementById('modalMask');
+  function openModal(){modalMask.classList.add('show');}
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('openModal').addEventListener('click',openModal);
+  document.getElementById('openModal2').addEventListener('click',function(e){e.preventDefault();openModal();});
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  document.getElementById('copyLink').addEventListener('click',function(e){
+    e.preventDefault();
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('本页链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
